@@ -1,0 +1,34 @@
+---
+description: Astro static + Cloudflare Pages architecture, buses, and modern platform APIs
+globs: "{src,functions,public}/**/*.{astro,ts,js,mjs}"
+alwaysApply: false
+---
+
+# Platform edge
+
+## Architecture
+- Static Astro build → `dist/` on Cloudflare Pages. No Astro SSR adapter.
+- Server/edge code lives in `functions/` (Pages Functions) only — e.g. contact `POST`.
+- TypeScript strict; vanilla TS in `<script>` islands when interactivity is required.
+- Keep JS thin: event buses over prop-drilling frameworks.
+
+## Cross-component buses
+- `diagnosticBus.ts` — quiz/form state + `openContactForm` / `openDiagnosticQuiz`
+- `sessionBus.ts` — Monitor Session channels (`channel:enter` / `switchChannel`)
+- `#diagnostic` and `#kontakt` share `BleedCalculator` — do not fork a second form
+
+## Modern APIs (use when they fit)
+- View Transitions for diagnostic beat changes when available
+- CSS scroll-snap for mobile pricing/proces strips (not full-page y-snap)
+- Semantic landmarks, `lang="cs"`, JSON-LD `ProfessionalService`, `public/llms.txt`
+
+## Markup hygiene
+```astro
+<!-- ❌ BAD — soft spaces collapse Czech amounts -->
+<span class="amt">{amount} Kč</span>
+
+<!-- ✅ GOOD — explicit NBSP around amount/tier spans -->
+o&nbsp;<span class="amt">{amount}&nbsp;Kč</span>
+```
+
+Homepage anchors stay: `#dukaz` · `#diagnostic` · `#cenik` · `#proces` · `#kontakt`.

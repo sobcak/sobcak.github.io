@@ -1,0 +1,34 @@
+---
+description: Brutalist visual tokens, layout, and motion for sobcak.cz UI
+globs: src/**/*.{astro,css}
+alwaysApply: false
+---
+
+# Visual system
+
+Use CSS variables from `src/styles/global.css`. Do not hardcode palette values outside tokens.
+
+## Tokens
+- BG `#000000` → `--color-bg`; copy `--color-fg`; meta `--color-meta`; accents `--color-accent` / `--color-accent-hot`
+- `--color-loss` (`#FF4E42`) **only** for client annual-bleed amounts — nowhere else
+- PageSpeed rings: gold accent on black/grey only — never PSI green/amber/red
+- `--radius: 0`; borders `1px solid` `--color-border` (default) / accent (focus/active)
+
+## Layout & type
+- Breakpoints: `min-width: 768px`, `min-width: 1200px`; fluid `clamp()` via `--text-*` / `--space-*`
+- Content width: `--content-max` / `--measure`; pad with `--page-pad` + safe-area insets
+- Font: `--font-mono` only
+
+## Motion
+- Prefer compositor props (`transform`/`opacity`) and CSS timelines over JS scroll loops
+- Session easing: `--ease-out`; keep wipe/snap budgets short
+- `@media (prefers-reduced-motion: reduce)`: disable boot theatre, scroll-driven wipes, swipe requirements
+
+## Anti-patterns
+```css
+/* ❌ BAD — soft SaaS chrome */
+.card { border-radius: 16px; box-shadow: 0 8px 32px rgba(0,0,0,.4); }
+
+/* ✅ GOOD — sharp terminal edge */
+.panel { border: var(--border); border-radius: var(--radius); }
+```

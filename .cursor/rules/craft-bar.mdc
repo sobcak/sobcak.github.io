@@ -1,0 +1,23 @@
+---
+description: North-star craft bar — cutting-edge platform + restrained elegance for sobcak.cz
+alwaysApply: true
+---
+
+# Craft bar
+
+This site sells conversion architecture by *being* it. Every change must raise both technical edge and visual restraint.
+
+## Cutting edge (prefer platform, not libraries)
+- Ship modern browser primitives first: View Transitions, `animation-timeline`, Popover/Anchor, `content-visibility`, CSS scroll-snap, `dvh`/`clamp`, semantic HTML5.
+- Stay static Astro → Cloudflare Pages; edge logic only in `functions/`. No UI kits, no React/Vue/Svelte unless a decision explicitly adds them.
+- Zero render-blocking third parties (no font CDNs, no analytics SDKs by default). Local JetBrains Mono only.
+- Performance is product: aim ~0.8s feel, PageSpeed 90+, CLS near zero. Measure before micro-optimizing.
+
+## Elegance (brutalist, not busy)
+- One composition per viewport; one job per section. No card clutter, pill clusters, or dashboard chrome.
+- Sharp geometry (`border-radius: 0`), gold on black, silence over decoration. Motion creates hierarchy — never noise.
+- Respect Monitor Session theatre and `prefers-reduced-motion` (usable linear scroll when reduced).
+- Copy stays sharp Czech B2B — factual, margin-anchored; no agency clichés.
+
+## Before inventing
+Read `.cursor/decisions/DECISIONS.md`. Prefer tokens in `src/styles/global.css` and existing buses (`diagnosticBus`, `sessionBus`) over new patterns.

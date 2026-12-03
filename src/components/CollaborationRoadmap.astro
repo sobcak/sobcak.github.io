@@ -1,7 +1,7 @@
 ---
 /**
- * 5-Gate collaboration roadmap (#proces): contractual boundaries
- * as a mobile gate-by-gate snap protocol.
+ * 5-Gate collaboration roadmap (#proces): timeline + budget partnership
+ * framed as a mobile gate-by-gate snap protocol.
  */
 
 const gates = [
@@ -9,25 +9,25 @@ const gates = [
     id: '01',
     title: 'DIAGNOSTIKA A\u00A0PEVNÁ SPECIFIKACE',
     body:
-      'Písemná smlouva uzamyká rozsah, strukturu stránek a&nbsp;měřitelné cíle. Co není ve specifikaci, se fakturuje zvlášť – žádné tiché rozšiřování rozsahu.',
+      'Společně uzamkneme rozsah, strukturu stránek a&nbsp;měřitelné cíle. Specifikace drží cenu předvídatelnou – cokoliv navíc probereme jako samostatný krok, ne jako tiché rozjetí projektu.',
   },
   {
     id: '02',
-    title: '50% ZÁLOHA A\u00A0PODKLADY',
+    title: 'ZÁLOHA A\u00A0PODKLADY',
     body:
-      'Práce začíná až po připsání 50% nevratné zálohy. Na podklady máte 7&nbsp;dnů. Zpoždění na vaší straně neposouvá splatnost milníků – to chrání termín dodání.',
+      '50% záloha rezervuje váš termín ve frontě a&nbsp;spouští práci. Podklady do&nbsp;7&nbsp;dnů drží dodací okno; když dorazí později, posuneme společně milníky tak, aby kvalita nespadla. Záloha kryje vyhrazenou kapacitu – proto je nevratná.',
   },
   {
     id: '03',
     title: 'VÝVOJ NA UZAMČENÉM NÁHLEDU',
     body:
-      'Stavíme v&nbsp;čistém kódu na privátním náhledu <code>client.sobcak.cz</code>. Vidíte průběh, veřejnost ne.',
+      'Stavíme v&nbsp;čistém kódu na privátním náhledu <code>&lt;client&gt;.sobcak.cz</code>. Vidíte průběh, veřejnost ne.',
   },
   {
     id: '04',
     title: 'REVIZNÍ OKNO (MAX. 2 KOLA)',
     body:
-      'V&nbsp;ceně jsou dvě konsolidovaná kola revizí. Další změny se účtují 1&nbsp;500&nbsp;Kč/h. Jasný strop – bez nekonečného „ještě jedné drobnosti“.',
+      'V&nbsp;ceně jsou dvě konsolidovaná kola revizí – dost prostoru na doladění, bez roztečení rozpočtu. Další změny jdou 1&nbsp;500&nbsp;Kč/h, ať termín i&nbsp;cena zůstanou pod kontrolou.',
   },
   {
     id: '05',
@@ -35,7 +35,7 @@ const gates = [
     body:
       'Po doplatku 50% obdržíte kompletní zdrojový kód (.zip) a&nbsp;volíte: předání na vlastní hosting (0&nbsp;Kč/měs.), nebo Managed Edge Hosting (500&nbsp;Kč/měs.).',
     note:
-      'Founding Partner (−10&nbsp;000&nbsp;Kč u&nbsp;Tier&nbsp;02): reference do&nbsp;14&nbsp;dnů od spuštění je férový standard. Bez ní se rozdíl doúčtuje – sleva stojí na veřejném důkazu.',
+      'Founding Partner (−10&nbsp;000&nbsp;Kč u&nbsp;Tier&nbsp;02): sleva stojí na veřejné referenci do&nbsp;14&nbsp;dnů od spuštění. Když reference nepřijde, vrátíme cenu na plný Tier&nbsp;02 – férová výměna důkazu za slevu.',
   },
 ] as const;
 ---
@@ -47,11 +47,11 @@ const gates = [
   data-gate-protocol
 >
   <header class="roadmap__header">
-    <p class="meta roadmap__meta">// PROCES · 5 BRAN · SMLUVNÍ HRANICE</p>
+    <p class="meta roadmap__meta">// PROCES · 5 BRAN · TERMÍN A&nbsp;ROZPOČET</p>
     <h2 id="proces-heading" class="roadmap__title">PROCES SPOLUPRÁCE</h2>
     <p class="roadmap__lede">
-      Pět bran. Žádné měkké deadliny, žádné tiché rozšiřování rozsahu – jen
-      pevné milníky, které chrání termín i&nbsp;cenu.
+      Pět milníků. Společně držíme termín dodání i&nbsp;pevnou cenu – ať víte
+      přesně, co se kdy stane a&nbsp;za kolik.
     </p>
     <p class="roadmap__active meta" data-gate-active aria-live="polite">
       BRÁNA <span data-gate-current>01</span> // 05

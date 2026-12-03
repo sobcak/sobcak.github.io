@@ -37,6 +37,14 @@
 - `src/utils/sessionBus.ts` — Monitor Session channels: `dispatchChannelEnter` / `subscribeChannelEnter` / `switchChannel`
 - `#diagnostic` and `#kontakt` share one container (`BleedCalculator`): quiz → results+cat-eye sliders → form; Pricing `data-open-contact` + nav `#kontakt` jump straight to form
 
+## Cursor rules (`.cursor/rules/`)
+- `project-decisions.mdc` — always: read this file + general-behaviors before exploring
+- `craft-bar.mdc` — always: cutting-edge platform + restrained elegance north star
+- `visual-system.mdc` — `src/**/*.{astro,css}`: tokens, geometry, motion
+- `platform-edge.mdc` — Astro/TS/functions: static Pages, buses, modern APIs
+- `czech-copy.mdc` — copy surfaces: ToV + Czech typography
+- Complements global `web-rendering.mdc` / `web-security-boundaries.mdc` (dotfiles)
+
 ## Commands
 ```bash
 npm run dev      # local Astro
@@ -57,7 +65,7 @@ npm run preview  # preview dist/
 - `src/components/LockedEditorDemo.astro` — split-screen Locked-Schema sandbox (vanilla TS)
 - `src/components/BleedCalculator.astro` — unified `#diagnostic` / `#kontakt`: discrete quiz → results + dilating cat-eye V/AOV sliders → in-place contact form (`POST /api/contact`)
 - `src/components/PricingTiers.astro` — `#cenik` tier cards + Founding Partner + hosting options bar (`data-open-contact` → form + tier)
-- `src/components/CollaborationRoadmap.astro` — `#proces` 5-Gate contractual timeline
+- `src/components/CollaborationRoadmap.astro` — `#proces` 5-Gate timeline (partnership framing: termín + rozpočet)
 - `src/components/ContactTerminal.astro` — regional footer only (form lives in BleedCalculator)
 - `public/llms.txt`
 - `src/utils/diagnosticBus.ts`
@@ -72,6 +80,7 @@ npm run preview  # preview dist/
 - Audience: owners/jednatelé in Berounsko–Praha (manufacturing, high-margin craft, premium services, local B2B)
 - Tone: confident, sharp, factual, margin-anchored; no agency clichés
 - Typography: hard spaces after `v/s/z/k/o/u/i/a`; NBSP in thousands and before units; decimal comma; Czech quotes `„“`; en dash `–` with spaces
+- `#proces` framing: partnership that protects client timeline + budget — not contractual ultimata on the sales page (hard boundaries belong in the contract; on-site copy explains *why* the rules protect termín/cena)
 - Tech→business: target ~0,8 s load + no SQL/plugin attack surface; locked editor (~30 s content edits, layout locked); PageSpeed 90+ guarantee
 - design-home.cz proof PSI (lab, pagespeed.web.dev 2026-11-21): mobile 76/91/96/100 · desktop 80/91/96/100 (Perf/A11y/BP/SEO); ProofSection shows switchable MOBIL|DESKTOP vitals
 

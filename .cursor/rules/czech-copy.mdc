@@ -1,0 +1,25 @@
+---
+description: Czech B2B tone of voice and typography for sobcak.cz copy
+globs: "{src,public}/**/*.{astro,ts,txt,md}"
+alwaysApply: false
+---
+
+# Czech copy (ToV)
+
+Audience: owners/jednatelé in Berounsko–Praha (manufacturing, craft, premium services, local B2B).
+
+## Tone
+- Confident, sharp, factual, margin-anchored
+- Tech → business outcomes (~0,8 s load, locked editor, no SQL/plugin surface, PageSpeed 90+)
+- No agency clichés (“na míru”, “komplexní řešení”, empty superlatives)
+
+## Typography
+- Hard spaces after one-letter prepositions: `v/s/z/k/o/u/i/a` + NBSP
+- NBSP in thousands (`18&nbsp;000`) and before units (`Kč`, `s`)
+- Decimal comma (`0,8 s`); Czech quotes `„“`; en dash `–` with spaces
+- Lowercase after em-dashes; post-launch hosting copy: `0 Kč/měs.` (with period)
+
+## Framing notes
+- `#proces`: partnership protecting termín + rozpočet — not contractual ultimata on the sales page
+- Footer: `// Na architekturu dohlíží Oliver`; omit IČO until a real number exists
+- Pricing numbers and Founding Partner rules must match `DECISIONS.md` + `public/llms.txt`
